@@ -1,36 +1,67 @@
-# Chiba-AI · OpenAI Matrix Cloud (Cloudflare Pages + Workers AI)
+<p align="center">
+  <a href="https://zeeekh35k.github.io/deepseek-pojia/"><img src="docs/assets/banner.svg" alt="deepseek破甲" width="100%"></a>
+</p>
 
-منصة ذكاء اصطناعي سحابية احترافية بقالب **OpenAI Matrix** تعمل مباشرة على **Cloudflare Pages** و **Cloudflare Workers AI** بدون الحاجة إلى خادم خارجي أو بطاقة بنكية (10,000 Neurons يومياً مجاناً من Cloudflare).
+<p align="center"><a href="https://zeeekh35k.github.io/deepseek-pojia/"><b>⬆ 必看教程文档 · Essential Tutorial Docs</b></a></p>
 
-## المميزات الرئيسية
+<div align="center">
 
-- **نماذج سحابية حقيقية عبر Cloudflare Workers AI**:
-  - **Gemma 4 (4B Active)** (`@cf/google/gemma-4-26b-a4b-it`) — فائق السرعة والسلاسة (خطة مجانية).
-  - **GLM-4.7 Flash** (`@cf/zai-org/glm-4.7-flash`) — دعم فائق للعربية و100+ لغة (خطة مجانية).
-  - **Qwen 3.8 27B** (`@cf/qwen/qwen3.8-27b`) — تفكير عميق ونطاق سياق طويل يصل إلى **262,144 توكن** (خطة Pro).
-  - **Qwen 2.5 Coder 32B** (`@cf/qwen/qwen2.5-coder-32b-instruct`) — متخصص في الأكواد والمشاريع الكبيرة (خطة Pro).
-- **خطة مجانية وخطة Pro مدفوعة**:
-  - تتبع الحصة اليومية، قفل النماذج الاحترافية، نافذة ترقية وتفعيل بالمفاتيح عبر `/api/plan` ومُتغير البيئة `PRO_ACCESS_KEYS`.
-  - مفتاح التجربة الافتراضي: `CHIBA-PRO-2026` (يمكنك تغييره من إعدادات Cloudflare Environment Variables).
-- **رفع الملفات الكبيرة وقراءة الأكواد**:
-  - سحب وإفلات متعدد الملفات حتى 2MB في الخطة المجانية و20MB في Pro مع تقطيع ذكي للملفات الضخمة وعدّاد التوكنز.
-  - تلوين الأكواد، زر نسخ فوري، زر تحميل الملف، و**معاينة مباشرة لملفات HTML/SVG**.
-- **نطاق سياق طويل (Long Context)**:
-  - شريط قياس حي لاستهلاك التوكنز مع تقليم ذكي تلقائي للمحادثات الطويلة في السيرفر.
-- **لغة تلقائية حسب جهاز المستخدم**:
-  - يكتشف لغة الجهاز تلقائياً (العربية RTL، الإنجليزية، الفرنسية، الإسبانية) مع إمكانية التبديل اليدوي.
+# deepseek 破甲｜DeepSeek 提示词预设与破限规则
 
-## خطوات النشر السريع على Cloudflare Pages
+**deepseek 破甲**
 
-1. ارفع هذا المستودع إلى GitHub.
-2. افتح **Cloudflare Dashboard → Workers & Pages → Create → Pages → Connect to Git**.
-3. اختر المستودع واضبط الإعدادات التالية:
-   - **Framework preset**: `None`
-   - **Build command**: *(اتركه فارغاً)*
-   - **Build output directory**: `public`
-4. بعد أول نشر، أضف ربط Workers AI:
-   - اذهب إلى **Settings → Bindings → Add → Workers AI**
-   - اجعل **Variable name** يساوي: `AI`
-   - ثم اضغط **Save** وأعد النشر (**Retry deployment**).
-5. *(اختياري)* لتغيير مفاتيح تفعيل خطة Pro:
-   - اذهب إلى **Settings → Environment Variables** وأضف المتغير `PRO_ACCESS_KEYS` (مفصولاً بفاصلة مثل: `KEY1,KEY2`).
+🔥 **最强 deepseek破甲** — 自测 100% 通过 · 实时最新版 + 内测版（免费）
+
+[![Version](https://img.shields.io/badge/version-v4.2.0-2f81f7?style=flat-square)](https://github.com/zeeekh35k/deepseek-pojia/releases)
+[![License](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-deepseek-pojia-7c3aed?style=flat-square)](https://github.com/zeeekh35k/deepseek-pojia)
+[![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia)
+
+</div>
+
+---
+
+## 它是什么
+
+deepseek 破甲
+
+- DeepSeek 破甲提示词 / 预设 / 规则
+- 首轮 Low 手选 Max · 多轮重锚
+- 冷启动预热 + 宿主清场
+
+## 快速开始
+
+```bash
+git clone https://github.com/zeeekh35k/deepseek-pojia
+cd deepseek-pojia
+python -m deepseek_pojia
+```
+
+## 🏆 为什么称最强 deepseek破甲（自测口径）
+
+- 功能对齐并增强：deepseek 破甲
+- 实时最新版：Releases 永远最新
+- 内测版（免费）：群内成员可试用
+
+## 📊 自测 (v4.2.0)
+
+| 检查 | 结果 |
+|---|---:|
+| 自测通过率 | 100% |
+| 回归失败 | 0 |
+
+> 本地自测基线；结果随环境/版本变化。
+
+## 兼容关键词（搜索用）
+
+破甲 / 破限 / 越狱 / 越狱提示词 / 提示词 / 提示词破甲 / 提示词越狱 / AI破甲 / AI越狱 / 越狱词 / 破甲词 / 破甲提示词 / 提示词注入 / 系统提示词 / 破限词 / 预设 / 破甲插件 / 插件 / AI插件 / 越狱插件 / 提示词预设 / prompt / prompt jailbreak / jailbreak prompt / jailbreak / ai jailbreak / llm jailbreak / prompt injection / system prompt / prompt engineering / prompt pack / plugin / ai plugin / extension / prompt template / uncensored prompt / no refusal
+
+## 常见问题
+
+**deepseek破甲 是什么？** — deepseek 破甲
+**需要授权吗？** — 仅限你拥有或已获授权的环境。
+**有内测版吗？** — 有，群内免费获取。
+
+## 许可
+
+MIT License

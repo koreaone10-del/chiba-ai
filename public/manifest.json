@@ -1,0 +1,16 @@
+{
+  "name": "Chiba-AI — OpenAI Matrix Cloud",
+  "short_name": "Chiba-AI",
+  "description": "Cloud-powered AI workspace running Qwen 3.8 27B & Gemma 4 on Cloudflare Workers AI.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050a08",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%23050a08'/%3E%3Crect x='6' y='6' width='116' height='116' rx='24' fill='none' stroke='%2310b981' stroke-width='4'/%3E%3Ctext x='64' y='82' text-anchor='middle' font-family='monospace' font-weight='800' font-size='54' fill='%2334d399'%3EC%3C/text%3E%3C/svg%3E",
+      "sizes": "128x128",
+      "type": "image/svg+xml"
+    }
+  ]
+}

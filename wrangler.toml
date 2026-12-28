@@ -1,0 +1,20 @@
+# Cloudflare Pages + Workers AI Configuration for Chiba-AI
+name = "chiba-ai"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "public"
+
+# Cloudflare Workers AI Binding
+# Note: Also add this binding in Cloudflare Dashboard:
+# Workers & Pages -> chiba-ai -> Settings -> Bindings -> Add -> Workers AI (Variable name: AI)
+[ai]
+binding = "AI"
+
+[vars]
+APP_NAME = "Chiba-AI"
+DEFAULT_MODEL = "@cf/qwen/qwen3.8-27b"
+FAST_MODEL = "@cf/google/gemma-4-26b-a4b-it"
+CODER_MODEL = "@cf/qwen/qwen2.5-coder-32b-instruct"
+FLASH_MODEL = "@cf/zai-org/glm-4.7-flash"
+FREE_DAILY_LIMIT = "25"
+# Comma-separated Pro activation keys (override in Cloudflare Dashboard -> Settings -> Environment Variables as Secret)
+PRO_ACCESS_KEYS = "CHIBA-PRO-2026,CHIBA-VIP-MATRIX"

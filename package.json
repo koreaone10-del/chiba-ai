@@ -1,0 +1,7 @@
+{
+  "name": "chiba-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Chiba-AI OpenAI Matrix Cloud powered by Cloudflare Pages and Workers AI"
+}
